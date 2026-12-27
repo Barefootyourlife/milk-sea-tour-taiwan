@@ -920,150 +920,146 @@
     </div>
   </header>
   
+
 <!-- 品牌升級公告 START -->
 <style>
-  .upgrade-banner {
-    box-sizing: border-box;
-    padding: 65px 24px;
-    text-align: center;
-    color: #ffffff;
-    background:
-      radial-gradient(ellipse at 15% 0%,
-        #174c60 0%, transparent 60%),
-      linear-gradient(135deg, #061522, #0d2b3e);
-  }
+body {
+  overflow: hidden;
+}
 
-  .upgrade-card {
-    max-width: 720px;
-    margin: auto;
-    padding: 42px 25px;
-    background: rgba(255,255,255,.06);
-    border: 1px solid rgba(159,243,255,.22);
-    border-radius: 28px;
-    backdrop-filter: blur(20px);
-    box-shadow: 0 15px 50px rgba(0,0,0,.25);
-  }
-
-  .upgrade-brand {
-    color: #9ff3ff;
-    font-size: 12px;
-    letter-spacing: 5px;
-  }
-
-  .upgrade-card h2 {
-    font-size: clamp(28px, 4vw, 42px);
-    letter-spacing: 3px;
-    line-height: 1.5;
-    margin: 22px 0;
-  }
-
-  .upgrade-card p {
-    color: #b4c8d3;
-    line-height: 1.9;
-    font-size: 15px;
-  }
-
-  .upgrade-status {
-    color: #bdf6ef;
-    font-size: 13px;
-    margin: 25px 0;
-  }
-
-  .upgrade-line {
-    display: inline-block;
-    padding: 14px 32px;
-    border-radius: 50px;
-    background: linear-gradient(135deg,
-      #9ff3ff, #bdf6ef);
-    color: #062640;
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  #trips .slider,
-  #boats .slider,
-  .brand-mark {
-    display: none;
-  }
-
-  #trips .trip-layout {
-    grid-template-columns: 1fr;
-  }
-  .upgrade-banner {
+.upgrade-banner {
   position: fixed;
   inset: 0;
   z-index: 99999;
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 24px;
+  justify-content: flex-end;
+  padding: 40px 8%;
   overflow-y: auto;
-}
-
-.upgrade-card {
-  width: 100%;
-  max-width: 720px;
-  margin: auto;
-}
-
-body {
-  overflow: hidden;
-}
-  /* 海洋光影效果 */
-.upgrade-banner {
+  box-sizing: border-box;
   background:
-    radial-gradient(ellipse at 20% 15%,
-      #205b70 0%, transparent 50%),
-    radial-gradient(ellipse at 85% 90%,
-      #17606b 0%, transparent 45%),
-    linear-gradient(160deg, #061522, #0b2939);
-  isolation: isolate;
-}
-
-.upgrade-banner::before {
-  content: "";
-  position: absolute;
-  left: -25%;
-  bottom: -55%;
-  width: 150%;
-  height: 85%;
-  border-radius: 45%;
-  background: rgba(111, 218, 232, .06);
-  box-shadow:
-    0 -20px 60px rgba(111,218,232,.08),
-    0 -60px 100px rgba(111,218,232,.06);
-  animation: oceanWave 12s ease-in-out infinite;
-  pointer-events: none;
-  z-index: -1;
+    linear-gradient(
+      135deg,
+      rgba(0,40,50,.05),
+      rgba(0,40,50,.16)
+    ),
+    url('./IMG_6340.jpeg') center/cover no-repeat;
 }
 
 .upgrade-card {
-  border: 1px solid rgba(159,243,255,.25);
-  animation: oceanGlow 5s ease-in-out infinite;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 460px;
+  padding: 35px 28px;
+  text-align: center;
+  background: rgba(248,252,251,.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(0,30,40,.18);
+  color: #123544;
+  font-family: "Helvetica Neue",
+    "PingFang TC", "Noto Sans TC",
+    "Microsoft JhengHei", sans-serif;
 }
 
-@keyframes oceanWave {
-  0%, 100% {
-    transform: rotate(-5deg) translateY(0);
-  }
-  50% {
-    transform: rotate(5deg) translateY(-30px);
-  }
+.upgrade-logo {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
 }
 
-@keyframes oceanGlow {
-  0%, 100% {
-    box-shadow: 0 0 30px rgba(100,220,240,.08);
-  }
-  50% {
-    box-shadow: 0 0 65px rgba(100,220,240,.20);
-  }
+.upgrade-brand {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #34545e;
+  margin-bottom: 18px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .upgrade-banner::before,
+.upgrade-title {
+  font-size: 38px;
+  font-weight: 300;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin: 15px 0 22px;
+  color: #123544;
+}
+
+.upgrade-divider {
+  width: 45px;
+  height: 1px;
+  margin: 20px auto;
+  background: #789ca4;
+}
+
+.upgrade-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #123544;
+}
+
+.upgrade-card p {
+  color: #344b55;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+.upgrade-status {
+  font-size: 13px;
+  color: #246052;
+  margin: 25px 0 18px;
+}
+
+.upgrade-line {
+  display: block;
+  padding: 14px 25px;
+  background: #123544;
+  color: #ffffff;
+  border-radius: 50px;
+  font-size: 14px;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+  .upgrade-banner {
+    align-items: flex-end;
+    justify-content: center;
+    padding: 24px 18px 35px;
+    background:
+      linear-gradient(
+        180deg,
+        transparent 35%,
+        rgba(9,100,112,.12) 55%,
+        #167e90 100%
+      ),
+      url('./IMG_6340.jpeg')
+      40% top / auto 76% no-repeat,
+      #167e90;
+  }
+
   .upgrade-card {
-    animation: none;
+    padding: 25px 20px;
+  }
+
+  .upgrade-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .upgrade-title {
+    font-size: 34px;
+  }
+
+  .upgrade-subtitle {
+    font-size: 16px;
   }
 }
 </style>
@@ -1071,15 +1067,28 @@ body {
 <section class="upgrade-banner">
   <div class="upgrade-card">
 
+    <img src="./IMG_5719.jpeg"
+         class="upgrade-logo"
+         alt="光腳悠遊 Barefoot Yourlife">
+
     <div class="upgrade-brand">
       BAREFOOT YOURLIFE
     </div>
 
-    <h2>下一段航程，<br>正在準備中。</h2>
+    <div class="upgrade-title">
+      Enjoy your life.
+    </div>
+
+    <div class="upgrade-divider"></div>
+
+    <div class="upgrade-subtitle">
+      下一段航程，正在準備中。
+    </div>
 
     <p>
       官網形象升級中<br>
-      我們正在準備更美好的海上旅遊體驗。
+      我們正在為每一位旅人，<br>
+      準備更美好的海上體驗。
     </p>
 
     <div class="upgrade-status">
@@ -1096,6 +1105,7 @@ body {
   </div>
 </section>
 <!-- 品牌升級公告 END -->
+
 
  <main id="top">
     <section class="hero">
