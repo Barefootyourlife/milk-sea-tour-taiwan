@@ -1009,6 +1009,63 @@
 body {
   overflow: hidden;
 }
+  /* 海洋光影效果 */
+.upgrade-banner {
+  background:
+    radial-gradient(ellipse at 20% 15%,
+      #205b70 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 90%,
+      #17606b 0%, transparent 45%),
+    linear-gradient(160deg, #061522, #0b2939);
+  isolation: isolate;
+}
+
+.upgrade-banner::before {
+  content: "";
+  position: absolute;
+  left: -25%;
+  bottom: -55%;
+  width: 150%;
+  height: 85%;
+  border-radius: 45%;
+  background: rgba(111, 218, 232, .06);
+  box-shadow:
+    0 -20px 60px rgba(111,218,232,.08),
+    0 -60px 100px rgba(111,218,232,.06);
+  animation: oceanWave 12s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.upgrade-card {
+  border: 1px solid rgba(159,243,255,.25);
+  animation: oceanGlow 5s ease-in-out infinite;
+}
+
+@keyframes oceanWave {
+  0%, 100% {
+    transform: rotate(-5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(5deg) translateY(-30px);
+  }
+}
+
+@keyframes oceanGlow {
+  0%, 100% {
+    box-shadow: 0 0 30px rgba(100,220,240,.08);
+  }
+  50% {
+    box-shadow: 0 0 65px rgba(100,220,240,.20);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .upgrade-banner::before,
+  .upgrade-card {
+    animation: none;
+  }
+}
 </style>
 
 <section class="upgrade-banner">
